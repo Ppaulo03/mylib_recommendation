@@ -85,7 +85,7 @@ class RecommendationService:
                         image_url=payload.get("image_url"),
                         score=self._calculate_boosted_score(
                             vector_score=res["score"],
-                            rating_avg=payload.get("rating_avg"),
+                            rating_avg=payload.get("rating_adjusted"),
                             item_popularity=payload.get("popularity"),
                             target_popularity=target_popularity,
                         ),
