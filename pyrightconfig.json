@@ -1,0 +1,11 @@
+{
+    "include": [
+        "apps",
+        "libs",
+        "services"
+    ],
+    "venvPath": ".",
+    "venv": ".venv",
+    "reportMissingImports": "error",
+    "reportUnsupportedDunderAll": "none"
+}

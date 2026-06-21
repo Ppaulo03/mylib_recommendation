@@ -1,0 +1,23 @@
+[project]
+name = "api"
+version = "0.1.0"
+description = "Recommendation API"
+requires-python = ">=3.13"
+dependencies = [
+    "shared",
+    "infrastructure",
+    "fastapi>=0.128.2",
+    "uvicorn>=0.40.0",
+    "numpy>=1.26.0",
+]
+
+[tool.uv.sources]
+shared = { workspace = true }
+infrastructure = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["api"]

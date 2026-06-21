@@ -1,0 +1,356 @@
+{
+    "Ação": {
+        "movies": [
+            "Ação",
+            "Faroeste",
+            "Guerra",
+            "Crime"
+        ],
+        "series": [
+            "Action & Adventure",
+            "Crime",
+            "Faroeste",
+            "War & Politics"
+        ],
+        "games": [
+            "Action",
+            "Fighting",
+            "Hack and slash/Beat 'em up",
+            "MOBA",
+            "Shooter",
+            "Stealth",
+            "Warfare"
+        ],
+        "manga": [
+            "Action",
+            "Combat Sports",
+            "Gore",
+            "Mahou Shoujo",
+            "Martial Arts",
+            "Mecha",
+            "Military",
+            "Organized Crime",
+            "Samurai",
+            "Super Power"
+        ],
+        "anime": [
+            "Action",
+            "Combat Sports",
+            "Gore",
+            "Mahou Shoujo",
+            "Martial Arts",
+            "Mecha",
+            "Military",
+            "Organized Crime",
+            "Samurai",
+            "Super Power"
+        ]
+    },
+    "Aventura": {
+        "movies": [
+            "Aventura",
+            "Fantasia",
+            "Faroeste"
+        ],
+        "series": [
+            "Action & Adventure",
+            "Faroeste"
+        ],
+        "games": [
+            "Adventure",
+            "Fantasy",
+            "Hack and slash/Beat 'em up",
+            "Open world",
+            "Platform",
+            "Point-and-click",
+            "Role-playing (RPG)",
+            "Stealth",
+            "Survival"
+        ],
+        "manga": [
+            "Adventure",
+            "Fantasy",
+            "Isekai",
+            "Reincarnation",
+            "Samurai",
+            "Survival",
+            "Urban Fantasy",
+            "Video Game"
+        ],
+        "anime": [
+            "Adventure",
+            "Fantasy",
+            "Isekai",
+            "Reincarnation",
+            "Samurai",
+            "Survival",
+            "Urban Fantasy",
+            "Video Game"
+        ]
+    },
+    "Comédia": {
+        "movies": [
+            "Comédia",
+            "Cinema TV"
+        ],
+        "series": [
+            "Comédia"
+        ],
+        "games": [
+            "Comedy"
+        ],
+        "manga": [
+            "Comedy",
+            "Gag Humor",
+            "Parody"
+        ],
+        "anime": [
+            "Comedy",
+            "Gag Humor",
+            "Parody"
+        ]
+    },
+    "Realidade": {
+        "movies": [
+            "Documentário",
+            "História"
+        ],
+        "series": [
+            "Documentário",
+            "História"
+        ],
+        "games": [
+            "Business",
+            "Historical",
+            "Non-fiction",
+            "Quiz/Trivia",
+            "Sport"
+        ],
+        "manga": [
+            "Historical",
+            "Slice of Life",
+            "Sports",
+            "Team Sports"
+        ],
+        "anime": [
+            "Historical",
+            "Slice of Life",
+            "Sports",
+            "Team Sports"
+        ]
+    },
+    "Drama": {
+        "movies": [
+            "Drama",
+            "Música"
+        ],
+        "series": [
+            "Drama"
+        ],
+        "games": [
+            "Drama",
+            "Visual Novel"
+        ],
+        "manga": [
+            "Drama",
+            "School"
+        ],
+        "anime": [
+            "Drama",
+            "School"
+        ]
+    },
+    "Cozy": {
+        "movies": [
+            "Família"
+        ],
+        "series": [
+            "Família"
+        ],
+        "games": [
+            "Educational",
+            "Kids",
+            "Party",
+            "Puzzle",
+            "Quiz/Trivia",
+            "Sandbox"
+        ],
+        "manga": [
+            "CGDCT",
+            "Educational",
+            "Iyashikei",
+            "Music",
+            "Pets",
+            "Slice of Life",
+            "Workplace"
+        ],
+        "anime": [
+            "CGDCT",
+            "Educational",
+            "Iyashikei",
+            "Music",
+            "Pets",
+            "Slice of Life",
+            "Workplace"
+        ]
+    },
+    "Fantasia": {
+        "movies": [
+            "Fantasia"
+        ],
+        "series": [
+            "Sci-Fi & Fantasy"
+        ],
+        "games": [
+            "Fantasy",
+            "Open world",
+            "Platform",
+            "Point-and-click",
+            "Role-playing (RPG)"
+        ],
+        "manga": [
+            "Anthropomorphic",
+            "Fantasy",
+            "Isekai",
+            "Mahou Shoujo",
+            "Mythology",
+            "Reincarnation",
+            "Super Power",
+            "Supernatural",
+            "Urban Fantasy",
+            "Vampire"
+        ],
+        "anime": [
+            "Anthropomorphic",
+            "Fantasy",
+            "Isekai",
+            "Mahou Shoujo",
+            "Mythology",
+            "Reincarnation",
+            "Super Power",
+            "Supernatural",
+            "Urban Fantasy",
+            "Vampire"
+        ]
+    },
+    "Ficção Científica": {
+        "movies": [
+            "Ficção científica"
+        ],
+        "series": [
+            "Sci-Fi & Fantasy"
+        ],
+        "games": [
+            "Science fiction"
+        ],
+        "manga": [
+            "Mecha",
+            "Sci-Fi",
+            "Space",
+            "Time Travel"
+        ],
+        "anime": [
+            "Mecha",
+            "Sci-Fi",
+            "Space",
+            "Time Travel"
+        ]
+    },
+    "Guerra": {
+        "movies": [
+            "Guerra"
+        ],
+        "series": [
+            "War & Politics"
+        ],
+        "games": [
+            "4X (explore, expand, exploit, and exterminate)",
+            "MOBA",
+            "Real Time Strategy (RTS)",
+            "Strategy",
+            "Tactical",
+            "Warfare"
+        ],
+        "manga": [
+            "Military"
+        ],
+        "anime": [
+            "Military"
+        ]
+    },
+    "Mistério": {
+        "movies": [
+            "Mistério",
+            "Thriller"
+        ],
+        "series": [
+            "Mistério"
+        ],
+        "games": [
+            "Mystery",
+            "Puzzle",
+            "Point-and-click",
+            "Thriller"
+        ],
+        "manga": [
+            "Detective",
+            "Mystery",
+            "Psychological",
+            "Suspense"
+        ],
+        "anime": [
+            "Detective",
+            "Mystery",
+            "Psychological",
+            "Suspense"
+        ]
+    },
+    "Romance": {
+        "movies": [
+            "Romance"
+        ],
+        "series": [
+            "Romance"
+        ],
+        "games": [
+            "Romance"
+        ],
+        "manga": [
+            "Boys Love",
+            "Girls Love",
+            "Love Polygon",
+            "Love Status Quo",
+            "Romance"
+        ],
+        "anime": [
+            "Boys Love",
+            "Girls Love",
+            "Love Polygon",
+            "Love Status Quo",
+            "Romance"  
+        ]
+    },
+    "Terror": {
+        "movies": [
+            "Terror",
+            "Thriller"
+        ],
+        "series": [
+            "Mistério"
+        ],
+        "games": [
+            "Horror",
+            "Thriller"
+        ],
+        "manga": [
+            "Gore",
+            "Horror",
+            "Vampire"
+        ],
+        "anime": [
+            "Gore",
+            "Horror",
+            "Vampire"
+        ]
+    }
+}

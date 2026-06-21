@@ -1,0 +1,19 @@
+[project]
+name = "workers-shared"
+version = "0.1.0"
+description = "Shared logic for workers"
+requires-python = ">=3.13"
+dependencies = [
+    "infrastructure",
+    "apscheduler>=3.11.2",
+]
+
+[tool.uv.sources]
+infrastructure = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["workers"]
